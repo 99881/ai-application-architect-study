@@ -6,13 +6,13 @@
 
 ## 25 分钟｜学习
 
-看框架测试的最小用例。用 Java 时，参照同样的输入断言编写现有框架测试。
+看 FastAPI 的 TestClient 最小用例。写下一个正常请求和一个空消息请求，以及你期望接口返回的结果。
 
 - [FastAPI · 测试](https://fastapi.tiangolo.com/zh/tutorial/testing/)
 
 ## 80 分钟｜动手实践
 
-搭一个最小端点，输入用户问题，返回类别、下一步和是否需要补信息。用固定响应准备一条成功和一条格式失败示例。
+用 Python 3.12 创建练习环境，用 FastAPI 写 POST /api/intent。请求接收用 Pydantic 校验的非空 message，响应返回固定的 category、next_step 和 needs_clarification。用 pytest 和 TestClient 断言一条正常请求的响应字段，以及一条空消息请求的校验错误。
 
 ## 15 分钟｜验收和记录
 

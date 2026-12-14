@@ -31,19 +31,19 @@
 
 ## 主练习技术平台
 
-这条实施路线采用 Java 服务。学习重点从业务流程和接口契约开始，再逐步加入模型、企业数据和生产治理。
+这条实施路线统一使用 Python 3.12。学习重点从业务流程和接口契约开始，再逐步加入模型、企业数据和生产治理。
 
 | 什么时候 | 平台与工具 | 要搭建的东西 |
 | --- | --- | --- |
 | 第 1 周前四天 | Markdown 或普通文档 | 画流程、填写需求表，定义输入、输出、权限和验收。第一天在这里开始。 |
-| 第 1 周第 5 天至第 1 个月 | Java 21、Spring Boot 与固定 JSON | 先启动一个返回固定样例的接口，用假数据跑通请求与结果。从第 2 周起接入 Spring AI 与可用模型。模型可以用本机或已有接口。 |
-| 第 2 个月 | Markdown、PDF、PostgreSQL 与 pgvector | 做文档入库、全文与向量检索、版本和角色过滤，并把回答指回制度条款。 |
-| 第 3–4 个月 | Spring Boot 模拟工单 API、MCP 与任务状态存储 | 先接只读查询，再接确认提交。加入可恢复的状态、重试及幂等。用 LangGraph 课程理解检查点机制，再将相同验收落到 Java 项目。 |
+| 第 1 周第 5 天至第 1 个月 | Python 3.12、FastAPI、Pydantic、pytest | 先起一个返回固定 JSON 的接口，校验请求与响应并写接口测试。第 2 周用 Python 接入已有模型服务或本地模型，复跑同一批用例。 |
+| 第 2 个月 | Python、PostgreSQL 与 pgvector | 导入 Markdown、PDF 和表格，比较全文与向量检索，按版本和角色过滤，把答案指回原文。 |
+| 第 3–4 个月 | FastAPI 模拟工单 API、MCP Python SDK、LangGraph | 用 FastAPI 提供模拟工单服务，用 MCP Python SDK 暴露只读查询工具。用 LangGraph 做人工确认、检查点和恢复，写入操作在服务端做幂等验证。 |
 | 第 5–6 个月 | OpenTelemetry 与 Docker Compose | 记录跨服务链路，搭建可复跑的测试环境，完成评测、部署回滚与架构评审。 |
 
 第一个端点用 HTTP 请求来验证。业务页面可以从简单接口演示起步，后续按需要再加。模型端、知识检索端和模拟工单端分开定义接口，以便用固定响应做回归。
 
-安装和版本以所选依赖的官方兼容要求为准。[Spring Boot 系统要求](https://docs.spring.io/spring-boot/system-requirements.html) · [Spring AI 参考文档](https://docs.spring.io/spring-ai/reference/index.html) · [pgvector](https://github.com/pgvector/pgvector)
+各阶段的官方参考可按练习需要查阅。[FastAPI 中文文档](https://fastapi.tiangolo.com/zh/) · [Pydantic](https://docs.pydantic.dev/latest/) · [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) · [LangGraph Python 快速开始](https://docs.langchain.com/oss/python/langgraph/quickstart) · [pgvector](https://github.com/pgvector/pgvector)
 
 ## 第一天产出如何用于后续练习
 

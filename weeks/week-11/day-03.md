@@ -6,14 +6,14 @@
 
 ## 25 分钟｜学习
 
-看应用侧工具调用和人工介入的配合方式。
+看工作流如何接收用户确认，理解应用层在调用 Python 提交函数前需要重新校验的条件。
 
-- [Spring AI · 工具调用，英文参考](https://docs.spring.io/spring-ai/reference/api/tools.html)
 - [Dify · 人工介入](https://docs.dify.ai/zh/cloud/use-dify/nodes/human-input)
+- [FastAPI · 测试](https://fastapi.tiangolo.com/zh/tutorial/testing/)
 
 ## 80 分钟｜动手实践
 
-在服务端提交前校验身份、权限、确认状态和草稿版本。用模拟下游记录已受理结果。
+在 FastAPI 服务中实现 Python 提交函数，调用前校验身份、权限、确认状态和草稿版本。用模拟下游验证有效确认后创建工单，旧版本确认时进入重新确认流程。
 
 ## 15 分钟｜验收和记录
 

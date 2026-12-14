@@ -6,14 +6,14 @@
 
 ## 25 分钟｜学习
 
-走 Java 路线时选看 P18、P19 的 Tools 和 Function Calling。其他路线复看现有工具契约。
+打开 MCP 服务端教程的 Python 示例，弄清函数签名如何成为工具的输入契约。今天先实现并测通 Python 查询函数，下一天再注册为 MCP Tool。
 
-- [黑马程序员 · Spring AI 大模型应用实战](https://www.bilibili.com/video/BV1MtZnYtEB3/)
-- [Spring AI · 工具调用，英文参考](https://docs.spring.io/spring-ai/reference/api/tools.html)
+- [MCP · 构建服务端，选 Python](https://modelcontextprotocol.io/docs/develop/build-server)
+- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)
 
 ## 80 分钟｜动手实践
 
-实现应用的查询函数，服务端取得测试身份并校验输入。保留简洁的工具输出，避免把多余字段交给模型。
+用 Pydantic 定义工单编号输入和查询结果。实现 Python 查询函数，从测试会话取得身份并调用第 1 天搭好的 FastAPI 模拟服务。用 pytest 验证本人查询、无权查询和无记录三类结果。
 
 ## 15 分钟｜验收和记录
 
