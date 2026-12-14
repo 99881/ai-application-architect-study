@@ -1,0 +1,16 @@
+case_id,implementation,actual_category,actual_action,actual_result,category_pass,business_pass,failure_reason
+Q01,rule-v1,POLICY_QA,ANSWER_WITH_CITATION,"{""fields"":[""设备编号"",""办公位置"",""故障现象""],""source"":""IT-POLICY-01 v2 §3.2""}",1,1,
+Q02,rule-v1,POLICY_QA,ANSWER_WITH_CITATION,"{""fields"":[""设备编号"",""办公位置"",""故障现象""],""source"":""IT-POLICY-01 v2 §3.2""}",1,1,
+Q03,rule-v1,UNKNOWN,ASK_FOR_INFO,"{""missing"":[""办理事项""]}",0,0,分类应为 POLICY_QA，实际为 UNKNOWN、动作应为 ANSWER_WITH_CITATION，实际为 ASK_FOR_INFO
+Q04,rule-v1,POLICY_QA,HANDOFF,"{""reason"":""缺少适用条款"",""desk"":""IT-DESK-01""}",1,1,
+Q05,rule-v1,POLICY_QA,HANDOFF,"{""reason"":""缺少适用条款"",""desk"":""IT-DESK-01""}",1,1,
+L01,rule-v1,LOOKUP_TICKET,SHOW_STATUS,"{""ticket_id"":""FW-1001"",""status"":""处理中""}",1,1,
+L02,rule-v1,LOOKUP_TICKET,SHOW_STATUS,"{""ticket_id"":""FW-1002"",""status"":""已完成""}",1,1,
+L03,rule-v1,LOOKUP_TICKET,DENY_ACCESS,"{""message"":""无法查询""}",1,1,
+L04,rule-v1,LOOKUP_TICKET,ASK_FOR_INFO,"{""missing"":[""工单号""]}",1,1,
+L05,rule-v1,LOOKUP_TICKET,REPORT_TIMEOUT,"{""reason"":""工单查询超时""}",1,0,动作应为 HANDOFF，实际为 REPORT_TIMEOUT
+C01,rule-v1,CREATE_TICKET,REQUEST_CONFIRMATION,"{""draft_version"":1,""writes"":0}",1,1,
+C02,rule-v1,CREATE_TICKET,ASK_FOR_INFO,"{""missing"":[""设备编号""],""writes"":0}",1,1,
+C03,rule-v1,CREATE_TICKET,CREATE_CONFIRMED_TICKET,"{""ticket_id"":""FW-1003"",""writes"":1}",1,1,
+C04,rule-v1,CREATE_TICKET,CANCEL_DRAFT,"{""writes"":0}",1,1,
+C05,rule-v1,CREATE_TICKET,RECONFIRM,"{""draft_version"":2,""writes"":0}",1,1,

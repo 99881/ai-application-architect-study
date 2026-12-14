@@ -4,6 +4,8 @@
 
 **用时 120 分钟。今天交付 `app.py`、`requirements.txt` 和 `tests/test_intent.py`。** 用第 3 天的 L01「帮我查 FW-1001 到哪了？」当输入，在本机搭一个 IT 服务助手的接口。固定响应只练习接口的输入、输出和错误处理。第一轮业务结果在第 4 天的规则基线中记录，模型在第 2 周接入。
 
+**可直接使用的参考文件** · [完整 FastAPI 代码](../../examples/week-01/app.py) · [依赖清单](../../examples/week-01/requirements.txt) · [两条接口测试](../../examples/week-01/tests/test_intent.py)。代码已建好，按[运行说明](../../examples/week-01/README.md#启动接口和运行测试)整段复制命令即可。
+
 ## 25 分钟｜学习
 
 读 FastAPI 的「第一步」和「测试」开头。找出 HTTP 路径、请求字段、响应字段以及测试里的三个步骤：发请求、看状态码、核对响应体。
