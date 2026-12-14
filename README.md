@@ -2,7 +2,7 @@
 
 以大型企业和国内传统行业的 **AI 应用架构师** 为目标，按六个月、24 周设计，每周 4–6 小时。每周用约 1–2 小时读指定章节，余下时间做练习、运行测试和记录结果。主线资料优先用中文，第三方译文已标明。模型实验可以用已有模型接口或本地模型，固定响应可用于验证应用流程和故障处理。
 
-各月资料表已加入对应的 **B 站视频**，标有建议周次、选看分集或用途。视频计入每周的学习时间，跟做时以本手册的案例和验收目标为准。遇到旧版 SDK、平台界面或安装命令，按同月官方文档核对。
+各月资料表已加入对应的 **B 站视频**，标有建议周次、选看分集和练习。视频计入每周的学习时间，优先按指定分集推进同一项目。用一套后端实现完成每周作业，Java 与 Python 可以选其中一条。遇到旧版 SDK、平台界面或安装命令，按同月官方文档核对。
 
 **六个月的验收**是交付一个可运行、可复测、可评审的企业 AI 应用，能说明业务收益如何衡量、系统如何实现、权限如何约束、改动如何验证、故障如何处理。
 
@@ -47,14 +47,15 @@
 | 实作参考 | 看索引方式、Top K 和测试检索。先看返回的原始片段，再检查回答与来源的对应关系。 | [Dify · 设置索引与检索](https://docs.dify.ai/zh/cloud/use-dify/knowledge/create-knowledge/setting-indexing-methods) · [测试检索](https://docs.dify.ai/zh/cloud/use-dify/knowledge/test-retrieval) |
 | 主读 | 第 6 章的常用评估工具，先理解检索和回答分别评什么。第一轮用人工标注和可复算的统计。 | [Datawhale · RAG 评估工具](https://github.com/datawhalechina/all-in-rag/blob/main/docs/chapter6/19_common_tools.md) |
 | B 站主看 | **第 5 周。** 看 Datawhale × 开放原子专题课 4.2，约 16 分钟，先理解检索增强生成的基本链路。看完画出本项目从文档到回答引用的流程。 | [Datawhale · 检索增强生成：原理、实践和应用场景](https://www.bilibili.com/video/BV1Sb421E74u/) |
-| B 站选看 | **第 6 周。** 看 RAG 实战演示，用案例文档跑通一条最小链路。混合检索、权限、引用版本和评估继续按本月 All-in-RAG 与项目用例练习。 | [Datawhale AI 夏令营 · 源大模型 RAG 实战](https://www.bilibili.com/video/BV1UKW5eBEP9/) |
+| B 站跟练 | **第 6 周。** 黑马程序员系列选看 **P46、P49–52**，约 64 分钟。跟做案例拆解、知识库更新、离线入库和在线问答，用自己的制度文档跑通一条带出处的最小链路。 | [黑马程序员 · 大模型 RAG 与 Agent 智能体项目实战，从 P46 开始](https://www.bilibili.com/video/BV1yjz5BLEoY?p=46) |
+| B 站专题 | **第 7–8 周。** AI_Julie《AI 工程师-RAG》选看 **02.3、02.8、02.9、05.2**，约 50 分钟，依次看父子分块、RRF 检索融合、重排与 RAGAS。根据失败样例挑一个优化点，在同一题集上比较。 | [AI_Julie · AI 工程师-RAG 合集，从 05.2 进入](https://www.bilibili.com/video/BV1dfTu6uE4L/) |
 
 | 周次 | 学完就做 | 本周交付 |
 | --- | --- | --- |
 | 第 5 周 | 自编 8–12 份短文档，包含版本变更、表格、扫描件和仅服务人员可见的规则。给每个片段保存来源、版本、生效日及访问范围。 | 文档目录、分段和元数据约定 |
 | 第 6 周 | 跑通入库、索引、检索、生成与引用。查询先按角色和生效范围过滤，回答链接到制度文件及页码或条款。证据不足时转人工。 | 可追溯的 RAG 原型 |
-| 第 7 周 | 将题集扩充至 30–40 条并补参考片段。固定语料、分段、Top K 与生成设置，对比关键词和混合检索。把输出错误归到数据、检索或生成环节。 | 检索基线、对比结果、失败分类 |
-| 第 8 周 | 发布一份新版制度，更新索引并验证旧版处理及权限。覆盖同义问法、版本冲突、无答案、扫描件识别错误和越权访问。 | 版本更新与权限回归报告 |
+| 第 7 周 | 将题集扩至 30–40 条，标出参考片段。固定语料、分段、Top K 和生成设置，在同一批题上对比关键词与混合检索。选做重排实验时固定召回候选，只改重排。记录 Hit@K，并按数据、检索和生成归类失败。 | 固定题集、检索对照与失败分类 |
+| 第 8 周 | 用第 7 周的题集抽样检查引用是否支持结论，记录无答案时是否转人工。发布一版新制度，复测旧版、无权访问和证据不足的处理。预留一批题到后期验收。 | 引用评测基线、知识版本与权限回归 |
 
 **月底验收** — 回答能定位到具体来源和适用版本，每条测试能解释是否通过。错误率按样本类型分别记录，保留可复查的失败实例。
 
@@ -67,6 +68,7 @@
 | 实作参考 | 看人工介入节点的表单、暂停和恢复流程，参考其交互方式实现确认环节。 | [Dify · 人工介入](https://docs.dify.ai/zh/cloud/use-dify/nodes/human-input) |
 | B 站主看 | **第 9 周。** 看 Hello-Agents 第 4 章上集的 ReAct 演示，关注模型如何选择工具并使用工具返回值。看完画出固定流程和模型可决策步骤的边界。 | [Datawhale · Hello-Agents 第四章：智能体范式构建（上）](https://www.bilibili.com/video/BV12Z63BCEn6/) |
 | B 站主看 | **第 10 周。** 看《从零开始写一个 MCP》第 1 集，约 10 分钟，理解 Host、Client 和 Server。再按当前文档用 SDK 接入自己的只读工单查询。 | [从零开始写一个 MCP（1）· 基本概念](https://www.bilibili.com/video/BV1zpdNYZErC/) |
+| B 站 Java 选看 | **第 10–11 周。** 用 Java 实现工单助手时，选看 **P18 编写 Tools、P19 Function Calling**，用 Spring AI 实现工具契约与调用。MCP 的 Host、Client 和 Server 仍按上面的协议章节学习。 | [黑马程序员 · Spring AI 大模型应用实战](https://www.bilibili.com/video/BV1MtZnYtEB3/) · [Spring AI · 工具调用，英文参考](https://docs.spring.io/spring-ai/reference/api/tools.html) |
 
 | 周次 | 学完就做 | 本周交付 |
 | --- | --- | --- |
@@ -84,7 +86,7 @@
 | 主读 | 读上下文与系统状态、Session 生命周期与恢复。可以把对话历史、当前模型输入和业务状态分别画出来。 | [Datawhale《How Agentic》第 3 章 · 理解上下文](https://github.com/datawhalechina/how-agentic/blob/main/docs/zh/part01/chapter03.md) · [阿里云 AgentCore · 托管 Harness 运行机制](https://help.aliyun.com/zh/agentcore/managed-harness-capability-and-runtime) |
 | 主读 | 读检查点、暂停恢复、确定性和幂等。区分恢复一次执行和重新发起一个业务动作。 | [LangGraph · 持久化执行，社区中文译文](https://docs.langchain.org.cn/oss/python/langgraph/durable-execution) |
 | 案例参考 | 看规则与工具如何提供给 Agent，如何用持续反馈校验执行结果。将研发案例中的约束和反馈方法用在工单流程。 | [OpenAI · Harness Engineering 简体中文版](https://openai.com/zh-Hans-CN/index/harness-engineering/) |
-| B 站导读 | **第 13 周。** 看 Harness 状态管理短讲。把视频里的任务进度、上下文快照和中间结果映射到工单助手，并列出哪些状态必须持久化。 | [Agent 状态管理：长任务断了以后怎么继续跑？](https://www.bilibili.com/video/av116683255580924/) |
+| B 站导读 | **第 13 周。** 在尚硅谷 LangGraph 系列先选看 **P08、P09** 的框架定位、状态、节点和边，约 14 分钟。用项目中的查单、等待确认和提交画一张状态图。 | [尚硅谷 · LangGraph 入门，从 P09 进入](https://www.bilibili.com/video/BV1z3NY66EY1?p=9) |
 | B 站跟练 | **第 14–15 周。** 选看分集标题以 **65、71、73、86** 开头的四节，分别对应数据库检查点、失败恢复、错误恢复和人工介入演示，合计约 34 分钟。照着做暂停、重启与恢复，再用本项目的下游模拟验证写操作防重。 | [尚硅谷 · LangGraph 智能体项目实战](https://www.bilibili.com/video/BV1z3NY66EY1/) |
 
 Harness 是围绕模型的运行层。在这个练习里，它承担上下文组装、工具调用策略、任务持久化、暂停和恢复、执行预算及事件记录。先用一个框架或一个可测试的后端实现运行机制。对比选型时再看现成 Harness 能否满足状态、扩展接口和运营要求。
@@ -106,14 +108,15 @@ Harness 是围绕模型的运行层。在这个练习里，它承担上下文组
 | 主读 | 看 Trace、Span、指标和日志，再看 SLI 与 SLO。定义任务成功、响应时延、工具故障和人工接管的可观察口径。 | [OpenTelemetry · 可观测性入门](https://opentelemetry.io/zh/docs/concepts/observability-primer/) · [Google Cloud · SLO 监控](https://docs.cloud.google.com/stackdriver/docs/solutions/slo-monitoring?hl=zh-cn) |
 | 实作参考 | 看模型用量、缓存和成本，理解网关令牌限流与滚动发布的职责。按所选部署方式实现对应练习。 | [微软 · AI 工作负载成本优化](https://learn.microsoft.com/zh-cn/startups/build/ai/ai-cost-optimization) · [Higress · 令牌限流](https://higress.ai/docs/ai/scene-guide/token-management) · [Kubernetes · 滚动更新](https://kubernetes.io/zh-cn/docs/tutorials/kubernetes-basics/update/update-intro/) |
 | B 站主看 | **第 17–18 周。** 从 **11:17** 看调用时间线，**14:02** 看评测，**16:01** 看一次工具失败。用同样的思路为工单助手标注一次正常轨迹和一次失败轨迹。 | [肖恩君 Sean · AI Agent 可观测性与 Evals 实测](https://www.bilibili.com/video/BV1k4HZ6xEHR/) |
-| B 站选看 | **第 18 周。** 参考录屏里的 Langfuse 接入、追踪和评估演示，配合当前文档给自己的应用串起模型、检索和工具调用记录。 | [BASEAGENT × LANGFUSE · Agent 可观测能力探索](https://www.bilibili.com/video/BV1eA2TBtEEQ/) |
+| B 站跟练 | **第 18 周。** 选看 OpenTelemetry 课程的 **21:43** 追踪、**25:33** 上下文传播和 **45:29** 分布式追踪。让应用与模拟工单服务出现在同一条轨迹上，核对父子 Span。 | [OpenTelemetry 课程 · 深入理解软件性能](https://www.bilibili.com/video/BV18urMBCEqD/) |
+| B 站跟练 | **第 20 周。** 尚硅谷 Docker 速通选看 **P18–20** 的 Compose 定义和 Dockerfile，约 26 分钟。用 Compose 启动应用和模拟下游，保存启动步骤、健康检查和镜像版本。 | [尚硅谷 · Docker 部署到实战，从 P18 开始](https://www.bilibili.com/video/BV1Zn4y1X7AZ/?p=18) · [Docker Compose 快速开始，英文参考](https://docs.docker.com/compose/gettingstarted/) |
 
 | 周次 | 学完就做 | 本周交付 |
 | --- | --- | --- |
-| 第 17 周 | 扩充题集和流程用例，留一批到最终验收。分别检查检索、引用、答案、工具参数、提交结果及权限，先规则评分，再抽样人工复核。 | 数据集、评分规则、基线与新版对比 |
-| 第 18 周 | 为模型、检索、工具和工作流状态关联 Trace ID，定义任务成功率、P95 延迟、平均任务成本以及接管率。 | 一条成功和一条失败请求的完整轨迹 |
+| 第 17 周 | 复用第 8 周的检索与引用基线，加入工具参数、权限、提交和恢复用例，建立端到端回归集。另留一批到最终验收。先规则评分，再抽样人工复核。 | 端到端用例、评分规则和版本对比 |
+| 第 18 周 | 为模型、检索和工具调用记录追踪信息，跨应用与模拟工单服务传递 Trace 上下文。定义任务成功率、P95 延迟、平均任务成本和接管率。 | 一条成功和一条失败请求的跨服务轨迹 |
 | 第 19 周 | 做两种流量假设的成本估算，按输入输出 Token 与其他运行成本拆分。测试模型超时和上游不可用时的限时、降级与恢复。 | 容量与成本表、故障演练记录 |
-| 第 20 周 | 将应用、模型、提示、语料索引和工作流版本纳入发布记录。设置回归门槛，演练一次小流量切换和回滚，并复查进行中的任务。 | 发布回滚记录、版本追溯与上线检查表 |
+| 第 20 周 | 用 Compose 搭可复现的试运行环境，记录应用镜像、模型、提示、语料索引和工作流版本。执行一次升级和回滚，跑最小回归集，复查进行中的任务。 | 启动配置、发布回滚记录与上线检查表 |
 
 **月底验收** — 能用同一批用例说明版本改动的收益和退化。能沿一次失败轨迹定位问题，给出估算口径，并展示回滚后对新请求和既有任务的验证结果。
 
@@ -124,12 +127,12 @@ Harness 是围绕模型的运行层。在这个练习里，它承担上下文组
 | 主读 | 读 AI 工作负载的设计原则。重点看可靠性、安全、性能、成本与运营，画清应用组件及模型服务的部署边界。 | [微软 · AI 工作负载设计原则](https://learn.microsoft.com/zh-cn/azure/well-architected/ai/design-principles) · [应用程序设计](https://learn.microsoft.com/zh-cn/azure/well-architected/ai/application-design) |
 | 主读 | 阅读提示注入、信息泄露、过度代理及向量数据风险的防护原则。用数据流向、工具授权和人工审批做架构检查。 | [OWASP 中国 · 大语言模型应用十大风险](https://www.owasp.org.cn/sys-nd/26.html) · [智能体应用安全指南](https://www.owasp.org.cn/sys-nd/21.html) |
 | 实作参考 | 写两份架构决策记录，并用真实项目的验收要求检查评审材料。 | [微软 · 维护架构决策记录](https://learn.microsoft.com/zh-cn/azure/well-architected/architect-role/architecture-decision-record) · [南方电网 · 调度智能体平台招标](https://cxwt.sc.csg.cn/zbgg/1200450491.jhtml) |
-| B 站跟练 | **第 20 或 21 周。** 只看 **3.3.3 Deployment 滚动更新**和 **3.3.4 回滚版本**，合计约 28 分钟。选择 Kubernetes 部署时跟练，保存一次更新和回滚后的回归记录。 | [Kubernetes 入门与微服务实战 · 滚动更新与回滚](https://www.bilibili.com/video/BV1MT411x7GH/) |
+| B 站进阶选看 | **第 21 周。** 采用 Kubernetes 路线时看 **3.3.3 Deployment 滚动更新**与 **3.3.4 回滚版本**，约 28 分钟。结合第 20 周的版本验证，加做一次滚动发布和回滚。 | [Kubernetes 入门与微服务实战 · 滚动更新与回滚](https://www.bilibili.com/video/BV1MT411x7GH/) |
 | B 站选看 | **第 22 周。** 看企业 AI 资产盘点、风险分级和审计证据。结合 OWASP 文档把治理要求变成项目评审里的权限矩阵和验收证据。 | [艾威培训 · 从 AI 狂热到 AI 可信治理的企业实践](https://www.bilibili.com/video/BV1W78E6BE15/) |
 
 | 周次 | 学完就做 | 本周交付 |
 | --- | --- | --- |
-| 第 21 周 | 比较专有网络或私有部署与托管模型的方案，标出身份、数据流向、模型连通性、运维职责和成本。目标岗位涉及信创时，加一页兼容性验证计划。 | 部署架构图、部署选型记录 |
+| 第 21 周 | 比较专有网络或私有部署与托管模型的方案，标出身份、数据流向、模型连通性、运维职责和成本。需要 Kubernetes 时，加做滚动发布和回滚。目标岗位涉及信创时，加一页兼容性验证计划。 | 部署架构图、部署选型记录 |
 | 第 22 周 | 联合验证知识权限、工具权限、确认边界、日志记录及数据脱敏。以合成样本检查旧制度、跨角色查询和外部文档的非业务指令不会改变授权。 | 权限矩阵、审计样例和回归结果 |
 | 第 23 周 | 按场景画出业务链路、AI 组件、系统接口和上线步骤，完成试点方案。定义采用率、任务成功率、人工处理耗时和扩围条件。 | 试点与运营方案、上线标准 |
 | 第 24 周 | 做一次 15 分钟架构评审。展示问答引用、申请提交、一次失败恢复和两版评测。将资料整理成可被他人复跑与核验的项目包。 | 五项成果齐备的评审材料 |
