@@ -10,6 +10,8 @@
 
 - [黑马程序员 · 大模型 RAG 与 Agent 智能体项目实战，从 P46 开始](https://www.bilibili.com/video/BV1yjz5BLEoY?p=46)
 
+**同课跟练代码** · [同课学习者 · 黑马课程代码目录](https://github.com/shangxiang0907/HeiMa-AI-LLM-RAG-Agent-Dev#readme) · [同课学习者 · 文档入库与检索代码](https://github.com/shangxiang0907/HeiMa-AI-LLM-RAG-Agent-Dev/blob/main/zhisaotong_agent/src/zhisaotong_agent/rag/vector_store.py)
+
 ## 80 分钟｜动手实践
 
 以第 5 周的文档为输入实现导入过程。记录处理结果和错误，核对文件、文档 ID 与索引记录的对应关系。

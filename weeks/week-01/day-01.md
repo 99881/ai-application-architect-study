@@ -10,6 +10,10 @@
 
 [吴恩达 × OpenAI · 02 提示词构建原则](https://www.bilibili.com/video/BV1ug4y157xA/) · [项目说明](../../project/README.md)
 
+**同课 Notebook** · [DeepSeek Notebook · 提示原则](../../resources/notebooks/02-guidelines-deepseek.ipynb) · [Datawhale 原版](https://github.com/datawhalechina/llm-cookbook/blob/3c336be6dead390ce6f9472517663875cc4645d0/content/%E5%BF%85%E4%BF%AE%E4%B8%80-Prompt%20Engineering%20For%20Developers/2.%20%E6%8F%90%E7%A4%BA%E5%8E%9F%E5%88%99%20Guidelines.ipynb)
+
+看视频时优先对照 Notebook 的第 2.1 节，关注怎么用分隔符写清输入、限制输出格式。在 GitHub 上可以先读代码。要在 Jupyter 跟练，下载 DeepSeek 版后运行安装和初始化单元格，再挑一个中文例子运行。
+
 ## 80 分钟｜动手实践
 
 ### 0–10 分钟｜弄清现有流程

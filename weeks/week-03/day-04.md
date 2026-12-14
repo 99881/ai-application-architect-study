@@ -10,6 +10,8 @@
 
 - [03 提示词迭代优化](https://www.bilibili.com/video/BV1yh411V7ge/)
 
+**同课 Notebook** · 对照迭代前后的提示词和输出，再回到自己的样本跑实验。[DeepSeek Notebook · 迭代优化](../../resources/notebooks/03-iterative-deepseek.ipynb)
+
 ## 80 分钟｜动手实践
 
 同条件跑对照组，比较通过率、失败类型、用量和耗时。复跑有明显差异的样本，标注波动。

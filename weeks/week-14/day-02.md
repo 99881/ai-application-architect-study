@@ -11,6 +11,8 @@
 - [Dify · 人工介入](https://docs.dify.ai/zh/cloud/use-dify/nodes/human-input)
 - [尚硅谷 · LangGraph 智能体项目实战](https://www.bilibili.com/video/BV1z3NY66EY1/)
 
+**同课跟练 Notebook** · [同课学习者 · 人工介入 Notebook](https://github.com/xbsheng/atguigu-note/blob/main/langgraph/%E4%BB%A3%E7%A0%81/langgraph/chapter04/01_HITL.ipynb)
+
 ## 80 分钟｜动手实践
 
 让流程停在等待确认，保存任务并返回等待状态。启动新进程读取同一任务，检查下一步是否仍然等待确认。

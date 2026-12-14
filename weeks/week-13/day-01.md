@@ -10,6 +10,8 @@
 
 - [尚硅谷 · LangGraph 入门，从 P09 进入](https://www.bilibili.com/video/BV1z3NY66EY1?p=9)
 
+**同课跟练课件和 Notebook** · [同课学习者 · LangGraph 基础课件](https://github.com/xbsheng/atguigu-note/blob/main/langgraph/%E8%AF%BE%E4%BB%B6/01-LangGraph%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8.md) · [同课学习者 · 图的最小 Notebook](https://github.com/xbsheng/atguigu-note/blob/main/langgraph/%E4%BB%A3%E7%A0%81/langgraph/chapter01/01_graph.ipynb)
+
 ## 80 分钟｜动手实践
 
 把查单、草稿、确认和提交映射到节点与转换，标记业务状态里哪些字段是后续步骤必需的。

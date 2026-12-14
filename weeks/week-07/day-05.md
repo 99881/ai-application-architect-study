@@ -10,6 +10,8 @@
 
 - [AI_Julie · AI 工程师-RAG 合集，从 05.2 进入](https://www.bilibili.com/video/BV1dfTu6uE4L/)
 
+**同主题中文笔记** · [All-in-RAG · 检索进阶与重排序](https://github.com/datawhalechina/all-in-rag/blob/main/docs/chapter4/15_advanced_retrieval_techniques.md)
+
 ## 80 分钟｜动手实践
 
 只对保留下来的同一组候选进行重排。各选两条改善和未改善的查询，检查候选缺失与排序错误。

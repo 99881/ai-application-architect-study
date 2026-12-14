@@ -10,6 +10,8 @@
 
 - [AI_Julie · AI 工程师-RAG 合集，从 05.2 进入](https://www.bilibili.com/video/BV1dfTu6uE4L/)
 
+**按故障选读** · [All-in-RAG · 文本分块](https://github.com/datawhalechina/all-in-rag/blob/main/docs/chapter2/05_text_chunking.md) · [All-in-RAG · 检索进阶与重排序](https://github.com/datawhalechina/all-in-rag/blob/main/docs/chapter4/15_advanced_retrieval_techniques.md)
+
 ## 80 分钟｜动手实践
 
 挑一个反复失败的问题，每次只修改一项配置。运行前后对照，并记录改善和退化的用例。

@@ -10,6 +10,8 @@
 
 [Datawhale · LLM Cookbook](https://github.com/datawhalechina/llm-cookbook) · [第 2 天指标与例题](day-02.md)
 
+**阅读定位** · 看第 2.1 节的输出格式与少样本示例。[DeepSeek Notebook · 提示原则](../../resources/notebooks/02-guidelines-deepseek.ipynb)
+
 ## 80 分钟｜动手实践
 
 ### 0–15 分钟｜建表与读例子

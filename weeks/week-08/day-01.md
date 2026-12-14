@@ -11,6 +11,8 @@
 - [Datawhale · RAG 评估工具](https://github.com/datawhalechina/all-in-rag/blob/main/docs/chapter6/19_common_tools.md)
 - [AI_Julie · AI 工程师-RAG 合集，从 05.2 进入](https://www.bilibili.com/video/BV1dfTu6uE4L/)
 
+**阅读定位** · [看 All-in-RAG 评估工具中的 Ragas 小节](https://github.com/datawhalechina/all-in-rag/blob/main/docs/chapter6/19_common_tools.md)
+
 ## 80 分钟｜动手实践
 
 定义引用存在、有效版本和能支持结论三个判定维度。在同一批输出上分别记分。

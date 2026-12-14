@@ -11,6 +11,8 @@
 - [Datawhale · 检索增强生成：原理、实践和应用场景](https://www.bilibili.com/video/BV1Sb421E74u/)
 - [Datawhale · All-in-RAG 正文目录](https://github.com/datawhalechina/all-in-rag/blob/main/docs/README.md)
 
+**同主题中文笔记** · [All-in-RAG · RAG 简介](https://github.com/datawhalechina/all-in-rag/blob/main/docs/chapter1/01_RAG_intro.md) · [All-in-RAG · 四步构建 RAG](https://github.com/datawhalechina/all-in-rag/blob/main/docs/chapter1/03_get_start_rag.md)
+
 ## 80 分钟｜动手实践
 
 按制度问答场景画五个处理步骤，标出哪个环节知道文档版本、页码与访问范围。

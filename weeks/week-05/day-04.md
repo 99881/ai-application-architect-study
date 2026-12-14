@@ -10,6 +10,8 @@
 
 - [AI_Julie · AI 工程师-RAG 合集，从 05.2 进入](https://www.bilibili.com/video/BV1dfTu6uE4L/)
 
+**同主题中文笔记** · [All-in-RAG · 文本分块](https://github.com/datawhalechina/all-in-rag/blob/main/docs/chapter2/05_text_chunking.md)
+
 ## 80 分钟｜动手实践
 
 用两种分段方式处理一份三层标题制度。抽查一条上下文依赖明显的条款是否保留标题、条件和例外。

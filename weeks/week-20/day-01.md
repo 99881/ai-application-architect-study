@@ -11,6 +11,8 @@
 - [尚硅谷 · Docker 部署到实战，从 P18 开始](https://www.bilibili.com/video/BV1Zn4y1X7AZ/?p=18)
 - [Docker Compose 快速开始，英文参考](https://docs.docker.com/compose/gettingstarted/)
 
+**同主题官方代码** · [Docker 官方 · Compose 示例仓库，英文](https://github.com/docker/awesome-compose)
+
 ## 80 分钟｜动手实践
 
 列应用和模拟服务的镜像、端口、健康检查及数据目录。指定统一的配置方式与测试环境变量。

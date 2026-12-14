@@ -11,6 +11,8 @@
 - [尚硅谷 · Docker 部署到实战，从 P18 开始](https://www.bilibili.com/video/BV1Zn4y1X7AZ/?p=18)
 - [Docker Compose 快速开始，英文参考](https://docs.docker.com/compose/gettingstarted/)
 
+**同主题官方代码** · [Docker 官方 · Compose 示例仓库，英文](https://github.com/docker/awesome-compose)
+
 ## 80 分钟｜动手实践
 
 编写能够一条命令启动的试运行环境，用虚构参数与测试数据。检查服务达到就绪后外部请求可用。

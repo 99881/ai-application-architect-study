@@ -11,6 +11,8 @@
 - [Kubernetes · 滚动更新](https://kubernetes.io/zh-cn/docs/tutorials/kubernetes-basics/update/update-intro/)
 - [Kubernetes 入门与微服务实战 · 滚动更新与回滚](https://www.bilibili.com/video/BV1MT411x7GH/)
 
+**阅读定位** · [Kubernetes · 按顺序看更新、验证和回滚操作](https://kubernetes.io/zh-cn/docs/tutorials/kubernetes-basics/update/update-intro/)
+
 ## 80 分钟｜动手实践
 
 选择当前路线做一次验证，记录滚动发布后的关联状态或复跑已有 Compose 升级脚本。涉及信创目标时补待核查的兼容清单。

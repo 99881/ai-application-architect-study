@@ -11,6 +11,8 @@
 - [AI_Julie · AI 工程师-RAG 合集，从 05.2 进入](https://www.bilibili.com/video/BV1dfTu6uE4L/)
 - [阿里云 · 知识库混合检索与 Rerank](https://help.aliyun.com/zh/tablestore/table-store-service/knowledge-storage-retrieval)
 
+**同主题中文笔记** · [All-in-RAG · 混合检索与 RRF](https://github.com/datawhalechina/all-in-rag/blob/main/docs/chapter4/11_hybrid_search.md)
+
 ## 80 分钟｜动手实践
 
 用关键词与向量的已有结果做融合。冻结候选及 Top K，比较只用单路和使用融合后的命中位置。

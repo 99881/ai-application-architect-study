@@ -11,6 +11,8 @@
 - [艾威培训 · 从 AI 狂热到 AI 可信治理的企业实践](https://www.bilibili.com/video/BV1W78E6BE15/)
 - [微软 · AI 工作负荷中的负责任 AI](https://learn.microsoft.com/zh-cn/azure/well-architected/ai/responsible-ai)
 
+**阅读定位** · [微软 · 负责任的 AI 中的风险评估和治理实践](https://learn.microsoft.com/zh-cn/azure/well-architected/ai/responsible-ai)
+
 ## 80 分钟｜动手实践
 
 列出模型、知识库、工具、日志、评测数据与业务记录。标注拥有者、访问角色、保存范围及需要审查的风险。

@@ -10,6 +10,8 @@
 
 - [从零开始写一个 MCP（1）· 基本概念](https://www.bilibili.com/video/BV1zpdNYZErC/)
 
+**同主题官方文档和代码** · [MCP 官方 · 架构概览，英文](https://modelcontextprotocol.io/docs/learn/architecture) · [MCP Python SDK · 最小服务端和客户端，英文](https://github.com/modelcontextprotocol/python-sdk#readme)
+
 ## 80 分钟｜动手实践
 
 为两个角色造三组工单。用一个最小模拟接口支持查进度，返回存在、无记录及超时三类模拟结果。

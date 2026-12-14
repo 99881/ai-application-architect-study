@@ -4,6 +4,8 @@
 
 各月资料表已加入对应的 **B 站视频**，标有建议周次、选看分集和练习。视频计入每周的学习时间，优先按指定分集推进同一项目。统一使用 Python 完成后端、模型接入、工具和工作流练习。遇到旧版 SDK、平台界面或安装命令，按同月官方文档核对。
 
+[视频配套笔记与 Notebook](resources/README.md)按周次列出可读章节、跟练代码和 DeepSeek 版下载入口。当天的资料也放到了对应日计划的学习区。
+
 ## 每天 2 小时怎么用
 
 | 时间 | 做什么 | 留下什么 |
@@ -57,9 +59,9 @@
 | 优先级 | 读到哪里 | 中文资料 |
 | --- | --- | --- |
 | 主读 | 先看 Transformer 的总体流程和分词。掌握 Token、上下文窗口和模型输入输出，能解释这些因素如何影响应用。 | [Hugging Face · Transformer](https://huggingface.co/learn/llm-course/zh-CN/chapter1/4) · [分词器](https://huggingface.co/learn/llm-course/zh-CN/chapter2/4) |
-| 主读 | 在《面向开发者的 Prompt Engineering》中读提示原则、迭代和推断。选型指南只看质量、成本、延迟和上下文。 | [Datawhale · LLM Cookbook](https://github.com/datawhalechina/llm-cookbook) · [微软 · AI 模型选型](https://learn.microsoft.com/zh-cn/azure/architecture/ai-ml/guide/choose-ai-model) |
+| 主读 | 在《面向开发者的 Prompt Engineering》中读提示原则、迭代和推断。选型指南只看质量、成本、延迟和上下文。 | [提示原则](resources/notebooks/02-guidelines-deepseek.ipynb) · [迭代优化](resources/notebooks/03-iterative-deepseek.ipynb) · [推断](resources/notebooks/05-inferring-deepseek.ipynb) · [微软 · AI 模型选型](https://learn.microsoft.com/zh-cn/azure/architecture/ai-ml/guide/choose-ai-model) |
 | 实作参考 | 读 JSON Schema 结构化输出示例和接口测试。缺少可用模型接口时，可参照 Qwen 中文文档的本地运行章节挑选本机适用模型。 | [百炼 · 结构化输出](https://help.aliyun.com/zh/model-studio/qwen-structured-output) · [FastAPI · 测试](https://fastapi.tiangolo.com/zh/tutorial/testing/) · [Qwen · Ollama 本地运行](https://qwen.readthedocs.io/zh-cn/stable/run_locally/ollama.html) |
-| B 站主看 | **第 1–2 周。** 看第 02 集提示原则、第 03 集迭代优化。看完用同一组输入对比两版提示词，记录格式校验结果和失败样例。该系列是 Datawhale 教材推荐的双语字幕版。 | [吴恩达 × OpenAI · 02 提示词构建原则](https://www.bilibili.com/video/BV1ug4y157xA/) · [03 提示词迭代优化](https://www.bilibili.com/video/BV1yh411V7ge/) |
+| B 站主看 | **第 1–3 周。** 第 1 周看第 02 集提示原则，第 3 周看第 03 集迭代优化。看完用同一组输入对比两版提示词，记录格式校验结果和失败样例。该系列是 Datawhale 教材推荐的双语字幕版。 | [吴恩达 × OpenAI · 02 提示词构建原则](https://www.bilibili.com/video/BV1ug4y157xA/) · [03 提示词迭代优化](https://www.bilibili.com/video/BV1yh411V7ge/) |
 | B 站选看 | **第 1 周。** 了解 Transformer 的整体结构和注意力机制，按需跳看。结合手册的分词器章节解释一个请求如何形成模型输入。 | [跟李沐学 AI · Transformer 论文逐段精读](https://www.bilibili.com/video/BV1pu411o7BE/) |
 
 | 周次 | 学完就做 | 本周交付 |

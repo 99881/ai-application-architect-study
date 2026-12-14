@@ -11,6 +11,8 @@
 - [Datawhale · Hello-Agents](https://github.com/datawhalechina/hello-agents)
 - [Datawhale · Hello-Agents 第四章：智能体范式构建（上）](https://www.bilibili.com/video/BV12Z63BCEn6/)
 
+**同课正文与代码** · [Hello-Agents · 第四章 4.2 ReAct](https://github.com/datawhalechina/hello-agents/blob/main/docs/chapter4/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E6%99%BA%E8%83%BD%E4%BD%93%E7%BB%8F%E5%85%B8%E8%8C%83%E5%BC%8F%E6%9E%84%E5%BB%BA.md#42-react) · [Hello-Agents · 第四章代码目录](https://github.com/datawhalechina/hello-agents/tree/main/code/chapter4)
+
 ## 80 分钟｜动手实践
 
 只提供约定的只读工具，允许模型选择调用或补问。把每次选择转成结构化事件并留证。

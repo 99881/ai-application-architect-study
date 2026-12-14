@@ -10,6 +10,8 @@
 
 - [肖恩君 Sean · AI Agent 可观测性与 Evals 实测](https://www.bilibili.com/video/BV1k4HZ6xEHR/)
 
+**同主题埋点示例** · [OpenInference · AI 调用链埋点示例，英文](https://github.com/Arize-ai/openinference)
+
 ## 80 分钟｜动手实践
 
 让模拟工具返回一次失败，核对 Trace 如何把问题定位到上游、应用或下游。记录错误分类和任务结果。

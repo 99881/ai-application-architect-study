@@ -11,6 +11,8 @@
 - [OpenTelemetry · 可观测性入门](https://opentelemetry.io/zh/docs/concepts/observability-primer/)
 - [OpenTelemetry 课程 · 深入理解软件性能](https://www.bilibili.com/video/BV18urMBCEqD/)
 
+**同主题代码** · [OpenTelemetry 官方 Demo，英文](https://github.com/open-telemetry/opentelemetry-demo)
+
 ## 80 分钟｜动手实践
 
 将问答和查单各画成请求、检索或模型、工具、模拟服务几个 Span。标记父子关系、业务状态和错误标识。
