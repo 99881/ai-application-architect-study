@@ -2,6 +2,8 @@
 
 [本周目录](README.md) · [项目背景、样本与技术平台](../../project/README.md) · [下一天](day-02.md)
 
+**已读《LLM Cookbook》必修一？** 直接做[第一次实战](../FAST-TRACK.md#第-1-次跑通真实模型)。这页的业务说明与已填流程表可作背景材料。
+
 **用时 120 分钟。今天交付一页《业务场景与流程定义》。** 练习使用 Markdown、普通文档或纸笔。第 5 天再用 Python 和 FastAPI 搭一个返回固定 JSON 的接口。
 
 **可直接使用的参考文件** · [已填好的三条业务流程](../../examples/week-01/docs/day-01-scope.md) · [报修制度样本](../../project/fixtures/it-policy-01-v2.md)。打开第一个文件就能逐行对照。

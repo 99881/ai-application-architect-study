@@ -6,6 +6,8 @@
 
 [视频配套笔记与 Notebook](resources/README.md)按周次列出可读章节、跟练代码和 DeepSeek 版下载入口。当天的资料也放到了对应日计划的学习区。
 
+**已经读完提示词工程或跑过 Notebook？** 走[实战快进路线](weeks/FAST-TRACK.md)。第一次接 DeepSeek，第二次跑评测，第三次看提示词对照和错误输出，通过后进入 RAG。
+
 ## 每天 2 小时怎么用
 
 | 时间 | 做什么 | 留下什么 |

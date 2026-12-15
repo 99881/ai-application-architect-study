@@ -4,6 +4,8 @@
 
 [第 1 周日计划](../../weeks/week-01/README.md) · [项目背景](../../project/README.md) · [报修制度原文样本](../../project/fixtures/it-policy-01-v2.md)
 
+已经完成提示词基础阅读时，可以直接跑[实战快进路线](../../weeks/FAST-TRACK.md)，用本目录的 DeepSeek 接口和评测脚本进入实战。
+
 ## 按天打开
 
 | 日期 | 已备好的文件 | 拿来怎么用 |
